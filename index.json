@@ -1,0 +1,94 @@
+{
+  "format": 1,
+  "title": {
+    "en": "PHYOK plugins",
+    "zh": "PHYOK 插件索引"
+  },
+  "description": {
+    "en": "DeepSeek Harness plugins from PHYOK.",
+    "zh": "PHYOK 提供的 DeepSeek Harness 插件。"
+  },
+  "metadata": {
+    "categories": {
+      "psychology": {
+        "title": {
+          "en": "Psychology and wellbeing",
+          "zh": "心理与健康"
+        }
+      }
+    },
+    "labels": {
+      "mcp": {
+        "title": {
+          "en": "MCP",
+          "zh": "MCP"
+        }
+      },
+      "oauth": {
+        "title": {
+          "en": "OAuth",
+          "zh": "OAuth"
+        }
+      },
+      "case-research": {
+        "title": {
+          "en": "Case research",
+          "zh": "个案研究"
+        }
+      }
+    },
+    "sortKeys": {
+      "published": {
+        "title": {
+          "en": "Last published",
+          "zh": "最近发布"
+        },
+        "order": "desc"
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-phyok-case-research",
+      "title": {
+        "en": "Xixue Psychological Case",
+        "zh": "熹学心理个案"
+      },
+      "description": {
+        "en": "Connect the PHYOK psychological case research MCP service through OAuth, organize concerns, patterns, relationships and tentative hypotheses, and review new ontology suggestions before they change the formal map.",
+        "zh": "通过 OAuth 将「心理个案探究」MCP 接入 DeepSeek Harness，梳理困扰、模式、关系与试探性假设；新理解先成为待审建议，由你在 PHYOK 工作台审阅确认。"
+      },
+      "icon": "icon.png",
+      "author": "SimonV89",
+      "homepage": "https://github.com/SimonV89/dsh-phyok-case-research#readme",
+      "repository": {
+        "url": "https://github.com/SimonV89/dsh-phyok-case-research"
+      },
+      "metadata": {
+        "category": "psychology",
+        "labels": [
+          "mcp",
+          "oauth",
+          "case-research"
+        ],
+        "sortKeys": {
+          "published": 1798189329
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798189329,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/SimonV89/dsh-phyok-case-research",
+            "commit": "5b238cef835bc6099bc210d310c88ce6420fc134"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.5"
+          }
+        }
+      ]
+    }
+  ]
+}
